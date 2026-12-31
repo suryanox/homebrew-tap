@@ -1,18 +1,18 @@
 class Rip < Formula
   desc "A TUI to list processes bound to ports and kill them interactively"
   homepage "https://github.com/suryanox/rip"
-  version "0.3.0"
+  version "1.0.0"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/suryanox/rip/releases/download/v#{version}/rip-x86_64-apple-darwin.tar.gz"
-      # sha256 "99bea0226e03d197b3a4e975ded869eb63bb0776781d188b29640876956cd0ad"
+      # sha256 "77f46bc6dad5d47fe87431def8077b36f446328a050e144a69b14b6d6daae19c"
     end
 
     on_arm do
       url "https://github.com/suryanox/rip/releases/download/v#{version}/rip-aarch64-apple-darwin.tar.gz"
-      # sha256 "60304f83cab7e85f73c4cbf4bf63e1aec2993290a97a93d1c6a38e11bc5786a9"
+      # sha256 "37ea83b2c2ced10d362d3aee233d73cb19f01521efb31528ba2a6acf5494f263"
     end
   end
 
