@@ -1,7 +1,7 @@
 class Scrap < Formula
   desc "Query, filter, and clean your Mac Trash with ease"
   homepage "https://github.com/suryanox/scrap"
-  version "1.1.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
